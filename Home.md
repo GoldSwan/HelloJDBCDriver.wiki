@@ -1,1 +1,1 @@
-Welcome to the HelloJDBCDriver wiki!
+Example : Connect JDBC Driver to connect to Oracle in Dynamic Web Project ,insert data and search data in your database. You have to add the correct ojdbc.jar for your version of Oracle in WEB-INF/lib. You can use any database if you have a jdbc library.
