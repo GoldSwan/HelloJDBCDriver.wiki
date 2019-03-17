@@ -5,7 +5,7 @@ Use JDBC Driver to connect to Oracle in Dynamic Web Project ,insert data and sea
 <h3>Useful Oracle SQL Plus command</h3>
 
 connect oracle command in SQL Plus : <br>
-conn [account]/ [password]<br><br>
+<b>conn [account]/ [password]</b><br><br>
 If you don't know system account password, try this command : <br>
-conn /as sysdba<br>
-alter user system identified by [new password]<br>
+<b>conn /as sysdba</b><br>
+<b>alter user system identified by [new password]</b><br>
